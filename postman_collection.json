@@ -56,7 +56,23 @@
               "script": {
                 "type": "text/javascript",
                 "exec": [
-                  "pm.test(\"Status code is 200\", function () {\n    pm.response.to.have.status(200);\n});\n\nlet responseJson = pm.response.json();\n\npm.test(\"firstName is Emily\", function () {\n    pm.expect(responseJson.firstName).to.eql(\"Emily\");\n});\n\npm.test(\"lastName is Johnson\", function () {\n    pm.expect(responseJson.lastName).to.eql(\"Johnson\");\n});\n\npm.test(\"id is 1\", function () {\n    pm.expect(responseJson.id).to.eql(1);\n});"
+                  "pm.test(\"Status code is 200\", function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});",
+                  "",
+                  "let responseJson = pm.response.json();",
+                  "",
+                  "pm.test(\"firstName is Emily\", function () {",
+                  "    pm.expect(responseJson.firstName).to.eql(\"Emily\");",
+                  "});",
+                  "",
+                  "pm.test(\"lastName is Johnson\", function () {",
+                  "    pm.expect(responseJson.lastName).to.eql(\"Johnson\");",
+                  "});",
+                  "",
+                  "pm.test(\"id is 1\", function () {",
+                  "    pm.expect(responseJson.id).to.eql(1);",
+                  "});"
                 ]
               }
             }
@@ -275,7 +291,23 @@
               "script": {
                 "type": "text/javascript",
                 "exec": [
-                  "pm.test(\"Status code is 200\", function () {\n    pm.response.to.have.status(200);\n});\n\nlet responseJson = pm.response.json();\n\npm.test(\"total is a positive number\", function () {\n    pm.expect(responseJson.total).to.be.a(\"number\").and.above(0);\n});\n\npm.test(\"totalProducts is a positive integer\", function () {\n    pm.expect(responseJson.totalProducts).to.be.a(\"number\").and.above(0);\n});\n\npm.test(\"totalQuantity is a positive integer\", function () {\n    pm.expect(responseJson.totalQuantity).to.be.a(\"number\").and.above(0);\n});"
+                  "pm.test(\"Status code is 200\", function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});",
+                  "",
+                  "let responseJson = pm.response.json();",
+                  "",
+                  "pm.test(\"total is a positive number\", function () {",
+                  "    pm.expect(responseJson.total).to.be.a(\"number\").and.above(0);",
+                  "});",
+                  "",
+                  "pm.test(\"totalProducts is a positive integer\", function () {",
+                  "    pm.expect(responseJson.totalProducts).to.be.a(\"number\").and.above(0);",
+                  "});",
+                  "",
+                  "pm.test(\"totalQuantity is a positive integer\", function () {",
+                  "    pm.expect(responseJson.totalQuantity).to.be.a(\"number\").and.above(0);",
+                  "});"
                 ]
               }
             }
@@ -294,13 +326,13 @@
             "method": "GET",
             "header": [],
             "url": {
-              "raw": "{{BaseUrl}}/carts/31",
+              "raw": "{{BaseUrl}}/carts/{{existing_cart_id}}",
               "host": [
                 "{{BaseUrl}}"
               ],
               "path": [
                 "carts",
-                "31"
+                "{{existing_cart_id}}"
               ]
             }
           },
@@ -314,7 +346,24 @@
               "script": {
                 "type": "text/javascript",
                 "exec": [
-                  "pm.test(\"Status code is 200\", function () {\n    pm.response.to.have.status(200);\n});\n\nlet responseJson = pm.response.json();\n\npm.test(\"totalProducts is 1\", function () {\n    pm.expect(responseJson.totalProducts).to.eql(1);\n});\n\npm.test(\"totalQuantity is 1\", function () {\n    pm.expect(responseJson.totalQuantity).to.eql(1);\n});\n\npm.test(\"product id matches environment product_id\", function () {\n    let productId = parseInt(pm.environment.get(\"product_id\"));\n    pm.expect(responseJson.products[0].id).to.eql(productId);\n});"
+                  "pm.test(\"Status code is 200\", function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});",
+                  "",
+                  "let responseJson = pm.response.json();",
+                  "",
+                  "pm.test(\"totalProducts is 1\", function () {",
+                  "    pm.expect(responseJson.totalProducts).to.eql(1);",
+                  "});",
+                  "",
+                  "pm.test(\"totalQuantity is 1\", function () {",
+                  "    pm.expect(responseJson.totalQuantity).to.eql(1);",
+                  "});",
+                  "",
+                  "pm.test(\"product id matches environment product_id\", function () {",
+                  "    let productId = parseInt(pm.environment.get(\"product_id\"));",
+                  "    pm.expect(responseJson.products[0].id).to.eql(productId);",
+                  "});"
                 ]
               }
             }
@@ -332,13 +381,13 @@
               }
             },
             "url": {
-              "raw": "{{BaseUrl}}/carts/31",
+              "raw": "{{BaseUrl}}/carts/{{existing_cart_id}}",
               "host": [
                 "{{BaseUrl}}"
               ],
               "path": [
                 "carts",
-                "31"
+                "{{existing_cart_id}}"
               ]
             }
           },
@@ -352,7 +401,9 @@
               "script": {
                 "type": "text/javascript",
                 "exec": [
-                  "pm.test(\"Status code is 200\", function () {\n    pm.response.to.have.status(200);\n});"
+                  "pm.test(\"Status code is 200\", function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});"
                 ]
               }
             }
@@ -361,13 +412,13 @@
             "method": "DELETE",
             "header": [],
             "url": {
-              "raw": "{{BaseUrl}}/carts/31",
+              "raw": "{{BaseUrl}}/carts/{{existing_cart_id}}",
               "host": [
                 "{{BaseUrl}}"
               ],
               "path": [
                 "carts",
-                "31"
+                "{{existing_cart_id}}"
               ]
             }
           },

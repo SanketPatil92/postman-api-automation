@@ -1,5 +1,5 @@
 {
-	"id": "dcc78335-a491-4bf3-91fc-dacee87114ce",
+	"id": "dcf5a52f-d82d-4658-93aa-db55c8083342",
 	"name": "TestEnv1",
 	"values": [
 		{
@@ -55,10 +55,16 @@
 			"value": "999999",
 			"type": "default",
 			"enabled": true
+		},
+		{
+			"key": "existing_cart_id",
+			"value": "31",
+			"type": "default",
+			"enabled": true
 		}
 	],
 	"color": null,
 	"_postman_variable_scope": "environment",
-	"_postman_exported_at": "2026-07-11T07:38:18.012Z",
-	"_postman_exported_using": "Postman/12.18.5-260710-0232"
+	"_postman_exported_at": "2026-12-11T08:52:49.413Z",
+	"_postman_exported_using": "Postman/12.40.4"
 }
